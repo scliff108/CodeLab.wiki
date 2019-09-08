@@ -1,1 +1,7 @@
 Welcome to the CodeLab wiki!
+
+[Syllabus](https://brocktonpublicschools-my.sharepoint.com/:b:/g/personal/shamusclifford_bpsma_org/EZJSuJiCjeNLhnW-Mk36S_8BXqBXBV5JIhqGLNNuJ2iS_g?e=rHHIyX)
+
+[Grading Policy](https://brocktonpublicschools-my.sharepoint.com/:b:/g/personal/shamusclifford_bpsma_org/ERd82WZ4DLJPhIM3zd1fd2sB3Zuyg3K3ZjNc_P7C3gE9YA?e=T0MZMa)
+
+[Student Contract](https://brocktonpublicschools-my.sharepoint.com/:b:/g/personal/shamusclifford_bpsma_org/EWXh0YgIPA5AqtB4gblkxToBHVJW1qWhOsNX-RP8vMomug?e=3Swi0Y)
