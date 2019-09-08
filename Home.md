@@ -1,4 +1,4 @@
-Welcome to the CodeLab wiki!
+Welcome to the CodeLab wiki! This is where you will find lesson overviews and important course documents.
 
 [Syllabus](https://brocktonpublicschools-my.sharepoint.com/:b:/g/personal/shamusclifford_bpsma_org/EZJSuJiCjeNLhnW-Mk36S_8BXqBXBV5JIhqGLNNuJ2iS_g?e=rHHIyX)
 
