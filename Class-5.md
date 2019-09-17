@@ -1,9 +1,10 @@
 # Agenda
 
 1. Opener: Review and [SUBMIT](https://airtable.com/shrSYQcOsDLeACq6x) your article and summary.
-2. Overview of Gallery Walk presentation style.
-3. Present articles in Gallery Walk.
-4. Closer: Write one paragraph about another article you found interesting.
+2. Have your GitHub page open for review by Mr. Clifford.
+3. Overview of Gallery Walk presentation style.
+4. Present articles in Gallery Walk.
+5. Closer: Write one paragraph about another article you found interesting.
 
 # Content Objectives
 
