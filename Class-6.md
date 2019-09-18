@@ -2,7 +2,7 @@
 
 1. Opener: 
 2. Students will be shown the basic GitHub flow.
-3. Students will complete the [Hello World]() exercise.
+3. Students will complete the [Hello World](https://guides.github.com/activities/hello-world/) exercise.
 . Closer: What are GitHub Branches?
 
 # Content Objectives
