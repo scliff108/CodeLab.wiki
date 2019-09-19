@@ -1,9 +1,9 @@
 # Agenda
 
-1. Opener: 
+1. Opener: Review **Merge** and **Branch** from our GitHub Vocab List.
 2. Students will be shown the basic GitHub flow.
 3. Students will complete the [Hello World](https://guides.github.com/activities/hello-world/) exercise.
-. Closer: What are GitHub Branches?
+4. Closer: What are GitHub Branches?
 
 # Content Objectives
 
