@@ -8,7 +8,9 @@
 
 # Content Objectives
 
-
+* Students will complete the Hello World tutorial to understand branching and merging on GitHub.
 
 # Language Objectives
+
+* Reasoning to explain the logic of an argument or solution.
 
