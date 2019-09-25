@@ -1,9 +1,9 @@
 # Agenda
 
 1. Opener: Look through [Mastering Markdown](https://guides.github.com/features/mastering-markdown/) to gain familiarity with the Markdown Language
-2. Demo [Project 1]()
+2. Demo [Project 1](https://github.com/scliff108/CodeLab/tree/master/GitHub/Project_1_Recipe_Markdown)
 3. Reminder of [Markdown Preview](https://code.visualstudio.com/docs/languages/markdown) and [StackEdit](https://stackedit.io/)
-3. Complete [Project 1]()
+3. Complete [Project 1](https://github.com/scliff108/CodeLab/tree/master/GitHub/Project_1_Recipe_Markdown)
 5. Closer: When do you commit?
 
 # Content Objectives
