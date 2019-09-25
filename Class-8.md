@@ -4,7 +4,7 @@
 2. Demo [Project 1](https://github.com/scliff108/CodeLab/tree/master/GitHub/Project_1_Recipe_Markdown)
 3. Reminder of [Markdown Preview](https://code.visualstudio.com/docs/languages/markdown) and [StackEdit](https://stackedit.io/)
 3. Complete [Project 1](https://github.com/scliff108/CodeLab/tree/master/GitHub/Project_1_Recipe_Markdown)
-5. Closer: When do you commit?
+5. Closer: When do you make a commit?
 
 # Content Objectives
 
