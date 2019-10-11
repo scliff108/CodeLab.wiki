@@ -4,7 +4,7 @@
 1. Discuss Vocab Test (Pushed to next Friday 10/18)
 1. Articles Pushed to next Friday 10/18
 1. Complete [Project 2](https://github.com/scliff108/CodeLab/tree/master/GitHub/Project_2_About_Me)
-1. Closer: Identify the Markdown on the About Mr. Clifford Page
+1. Closer: GitHub Vocab [Kahoot!](https://kahoot.com/)
 
 # Content Objectives
 
