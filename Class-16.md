@@ -1,6 +1,6 @@
 # Agenda
 
-1. Opener: Submit articles (if you have not done so already).
+1. Opener: [Submit articles](https://airtable.com/shrSYQcOsDLeACq6x) (if you have not done so already).
 1. Present Articles.
 1. GitHub Vocab Quiz.
 1. Closer: Answers to GitHub Vocab Quiz.
