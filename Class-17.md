@@ -1,5 +1,7 @@
 # Agenda
 
+Yes...It is my birthday!
+
 1. Opener: Review the [Mastering Markdown](https://guides.github.com/features/mastering-markdown/) Page.
 1. GitHub Markdown Quiz (Next Friday 11/1).
 1. (Re)Introduction to [Project 3](https://github.com/scliff108/CodeLab/tree/master/GitHub/Project_3_Free_For_All).
