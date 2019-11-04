@@ -1,6 +1,6 @@
 # Agenda
 
-1. Opener: Look over [HTML/CSS] repository.
+1. Opener: Look over [HTML/CSS](https://github.com/scliff108/CodeLab/tree/master/HTML_CSS) repository.
 1. Basics of HTML.
 1. Cloning a repository.
 1. Pacing for HTML/CSS.
