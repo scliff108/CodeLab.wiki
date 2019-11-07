@@ -8,7 +8,7 @@
 # Content Objectives
 
 * Students will be able to use basic HTML tags in a webpage.
-* Students will be able to use Hypertext to change pages.
+* Students will be able to use Hypertext to link to different pages.
 
 # Language Objectives
 
