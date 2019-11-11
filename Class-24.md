@@ -7,8 +7,8 @@
 
 # Content Objectives
 
-* Students will be able to use basic HTML tags in a webpage.
-* Students will be able to use Hypertext to link to different pages.
+* Students will be able to use basic HTML tags to create a webpage.
+* Students will be able to recreate a Markdown file using HTML.
 
 # Language Objectives
 
