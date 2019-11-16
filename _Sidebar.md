@@ -1,4 +1,6 @@
 * [Home](./)
+<!--* [Class 28](./Class-28)-->
+* [Class 27](./Class-27)
 * [Class 26](./Class-26)
 * [Class 25](./Class-25)
 * [Class 24](./Class-24)
