@@ -2,7 +2,7 @@
 
 1. Opener: Markup an HTML Webpage.
 1. Remake the HTML Webpage
-1. Work on Project 4.
+1. Work on Project 4 (Due Monday 11/25).
 1. Closer: [Quizlet](https://quizlet.com/_7ilvb7?x=1qqt&i=2fu4tk) Live.
 
 # Content Objectives
