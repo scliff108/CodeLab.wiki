@@ -2,7 +2,7 @@
 
 1. Opener: Review your article or the HTML Vocabulary.
 1. Present your articles in a Gallery Walk.
-1. Work on [Project 5](https://github.com/scliff108/CodeLab/tree/master/HTML_CSS/Project_5_About_Me) (Due Friday).
+1. Work on [Project 5](https://github.com/scliff108/CodeLab/tree/master/HTML_CSS/Project_5_About_Me) (Due Monday).
 1. Closer: [Quizlet Live](https://quizlet.com/live).
 
 # Content Objectives
