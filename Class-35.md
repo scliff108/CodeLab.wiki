@@ -2,7 +2,7 @@
 
 1. Opener: Review your article.
 1. Present your articles in a Gallery Walk.
-1. Closer: What article stood out to you and why?
+1. Closer: Which article stood out to you and why?
 
 # Content Objectives
 
