@@ -1,6 +1,6 @@
 # Agenda
 
-1. Opener: Markup this page with HTML Elements. Don't forget to label!
+1. Opener: Markup Page with HTMl.
 1. Work on [Project 6](https://github.com/scliff108/CodeLab/tree/master/HTML_CSS/Project_6_Free_For_All).
 1. Individual Field of Study.
 1. Closer: Kahoot!
