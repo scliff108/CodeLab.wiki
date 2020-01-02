@@ -1,4 +1,5 @@
 * [Home](./)
+* [Class 36](./Class-36)
 * [Class 35](./Class-35)
 * [Class 34](./Class-34)
 * [Class 33](./Class-33)
