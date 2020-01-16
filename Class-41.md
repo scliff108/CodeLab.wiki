@@ -1,16 +1,18 @@
 # Agenda
 
-1. Opener: On the back of your Weekly Check-In, write down your goal for the day.
-1. Web Design meetings.
+1. Opener: Take 5 minutes to review your article/summary.
+1. Present articles in small groups.
+1. Programming meetings.
 1. Complete Challenges and Projects in your field of study.
 1. Fill out weekly check in. **(Due Today!)**
-1. Closer: On the back of your Weekly Check-In, write down your progress toward your daily goal. Did you achieve it? Why or why not?
+1. Closer: On the back of your Weekly Check-In, write 2-3 sentences about the article you found most interesting.
 
 # Content Objectives
 
-- Students will complete the Weekly Check-in to keep track of their progress and ask questions about their area of focus.
+* Students will be able to present a current event or technological change. 
+* Students will be able to weigh the pros and cons of the current event or technological change. 
 
 # Language Objectives
 
-- Speaking to respond to what one has read, viewed, or heard.
-- Writing to describe an experiment, report one’s findings, and report one’s conclusion.
+* Speaking to make an oral presentation to one’s class, one’s peers, one’s community. 
+* Speaking to convey one’s thinking in complete sentences. 
