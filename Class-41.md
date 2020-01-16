@@ -1,7 +1,7 @@
 # Agenda
 
 1. Opener: Take 5 minutes to review your article/summary.
-1. Present articles in small groups.
+1. Present articles in small groups. (Let's try this again)
 1. Programming meetings.
 1. Complete Challenges and Projects in your field of study.
 1. Fill out weekly check in. **(Due Today!)**
