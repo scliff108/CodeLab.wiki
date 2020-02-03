@@ -1,11 +1,11 @@
 # Agenda
 
-1. Opener: Create a GitHub Account.
-2. Basic GitHub terminology.
-3. Follow me on GitHub.
-4. Read the CodeLab Wiki.
-5. Look through the CodeLab Repo Content.
-6. Closer: Complete your GitHub Profile.
+1. Opener: Test your shoe tying algorithm with your classmates.
+1. Create a GitHub Account.
+1. Basic GitHub terminology.
+1. Follow me on GitHub.
+1. Look through the CodeLab Repo Content.
+1. Closer: Complete your GitHub Profile.
 
 # Content Objectives
 
