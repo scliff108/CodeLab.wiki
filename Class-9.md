@@ -1,6 +1,6 @@
 # Agenda
 
-1. Opener: Review the [GitHub Quizlet](https://quizlet.com/446117855/github-markdown-flash-cards/).
+1. Opener: Take a [GitHub Quizlet](https://quizlet.com/446117855/github-markdown-flash-cards/) Test.
 1. Review the creation of the Markdown File from last class.
 1. Complete the recreation of the Markdown File from last class.
 1. Second Markdown File.
