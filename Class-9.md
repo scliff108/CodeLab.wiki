@@ -1,16 +1,15 @@
 # Agenda
 
-1. Opener: What are the 5 most important words about GitHub?
-2. Finish [Project 1](https://github.com/scliff108/CodeLab/tree/master/GitHub/Project_1_Recipe_Markdown).
-3. Prepare your article for Tuesday.
-4. Begin [Project 2](https://github.com/scliff108/CodeLab/tree/master/GitHub/Project_2_About_Me)
-3. Closer: Take a few minutes to review/find your article for Tuesday.
+1. Opener: Review the [GitHub Quizlet](https://quizlet.com/446117855/github-markdown-flash-cards/).
+1. Review the creation of the Markdown File from last class.
+1. Complete the recreation of the Markdown File from last class.
+1. Second Markdown File.
+1. Closer: List 3 markdown elements and their syntax.
 
 # Content Objectives
 
-* Students will show mastery of Version Control
-* Students will show improved knowledge of the GitHub Markdown Language
+- Students will be able to recreate a Markdown file.
 
 # Language Objectives
 
-* Reasoning to explain the logic of an argument or solution
+- Reasoning to identify a pattern, explain a pattern, and/or make a prediction based on a pattern.
