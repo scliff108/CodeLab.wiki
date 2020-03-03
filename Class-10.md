@@ -1,17 +1,14 @@
 # Agenda
 
-1. Opener: Review and [SUBMIT](https://airtable.com/shrSYQcOsDLeACq6x) your article and summary.
-2. Overview of presentation style.
-3. Present articles.
-4. Continue work on project 2.
-5. Closer: Write one paragraph about another article you found interesting.
+1. Opener: Find an article for next class and begin working on your summary.
+1. Review Mr. Clifford Markdown Page.
+1. Recreate Second Markdown File.
+1. Closer: Kahoot!
 
 # Content Objectives
 
-* Students will be able to present a current event or technological change. 
-* Students will be able to weigh the pros and cons of the current event or technological change. 
+- Students will be able to recreate a Markdown file.
 
 # Language Objectives
 
-* Speaking to make an oral presentation to one’s class, one’s peers, one’s community. 
-* Speaking to convey one’s thinking in complete sentences. 
+- Reasoning to identify a pattern, explain a pattern, and/or make a prediction based on a pattern.
